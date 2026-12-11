@@ -22,6 +22,15 @@ systems**, and **Physical AI** through reproducible systems, measurements, and c
 - Research background: wireless communication, networking, sensing, security, and machine-learning-enabled networks.
 - Engineering background: high-precision measurement instruments, high-speed and high-power circuits, embedded systems, MCUs, FPGAs, DSPs, ARMs, sensors, lasers, and motor/mechanical control.
 
+## Featured Demo
+
+**TScatter (NSDI 2021), live over the air.** A commodity ESP32 sends 54 Mb/s Wi-Fi.
+Our backscatter tag rotates the phase of every OFDM sample and carries up to
+10.62 Mb/s of its own data, which a USRP decodes in real time.
+**[Watch the 3-minute demo](https://xlstacklab.github.io/demo/tscatter/)** | [Code](https://github.com/xlstacklab/21NSDI_TScatter)
+
+<a href="https://xlstacklab.github.io/demo/tscatter/"><img src="https://xlstacklab.github.io/media/tscatter/teaser.gif" alt="TScatter live over-the-air demo" width="640"></a>
+
 ## Research Code
 
 | Project | Paper / Area | Code |
@@ -33,7 +42,7 @@ systems**, and **Physical AI** through reproducible systems, measurements, and c
 | **O-JRC** | Computer Networks 2025; open-source mmWave MIMO-OFDM joint radar-communication experimentation platform | [O-JRC](https://github.com/mmWave-MIMO-Testbed/O-JRC) |
 | **FTP** | INFOCOM 2024; millimeter-wave networking and beam training | [24InfoCom_FTP](https://github.com/xlstacklab/24InfoCom_FTP) |
 | **LightThief** | USENIX Security 2023; optical communication security and encoded-light backscatter | [23Security_LightThief](https://github.com/xlstacklab/23Security_LightThief) |
-| **TScatter** | NSDI 2021; WiFi OFDM backscatter | [21NSDI_TScatter](https://github.com/xlstacklab/21NSDI_TScatter) |
+| **TScatter** | NSDI 2021; WiFi OFDM backscatter, with an over-the-air hardware prototype | [21NSDI_TScatter](https://github.com/xlstacklab/21NSDI_TScatter) · [▶ Live demo](https://xlstacklab.github.io/demo/tscatter/) |
 | **VMscatter** | NSDI 2020; WiFi MIMO backscatter | [20NSDI_VMscatter](https://github.com/xlstacklab/20NSDI_VMscatter) |
 
 ## Research Interests
