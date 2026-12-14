@@ -26,14 +26,14 @@ systems**, and **Physical AI** through reproducible systems, measurements, and c
 
 **LScatter (SIGCOMM 2020).** Can a low-power tag send data anytime, anywhere?
 Our tag uses the LTE downlink already present at its antenna. Watch the switch encode bits on the reflection and the receiver recover them.
-**[Watch the 3:41 demo](https://xlstacklab.github.io/demo/lscatter/)** | [Code](https://github.com/xlstacklab/20SIGCOMM_LScatter)
+**[Live Demo · 3:41](https://xlstacklab.github.io/demo/lscatter/)** | [Code](https://github.com/xlstacklab/20SIGCOMM_LScatter)
 
 <a href="https://xlstacklab.github.io/demo/lscatter/"><img src="https://xlstacklab.github.io/media/lscatter/teaser.gif" alt="LScatter tag reflecting a 761 MHz LTE downlink" width="640"></a>
 
 **TScatter (NSDI 2021), live over the air.** A commodity ESP32 sends 54 Mb/s Wi-Fi.
 Our backscatter tag rotates the phase of every OFDM sample and carries up to
 10.62 Mb/s of its own data, which a USRP decodes in real time.
-**[Watch the 5-minute demo](https://xlstacklab.github.io/demo/tscatter/)** | [Code](https://github.com/xlstacklab/21NSDI_TScatter)
+**[Live Demo · 4:51](https://xlstacklab.github.io/demo/tscatter/)** | [Code](https://github.com/xlstacklab/21NSDI_TScatter)
 
 <a href="https://xlstacklab.github.io/demo/tscatter/"><img src="https://xlstacklab.github.io/media/tscatter/teaser.gif" alt="TScatter live over-the-air demo" width="640"></a>
 
@@ -48,8 +48,8 @@ Our backscatter tag rotates the phase of every OFDM sample and carries up to
 | **O-JRC** | Computer Networks 2025; open-source mmWave MIMO-OFDM joint radar-communication experimentation platform | [O-JRC](https://github.com/mmWave-MIMO-Testbed/O-JRC) |
 | **FTP** | INFOCOM 2024; millimeter-wave networking and beam training | [24InfoCom_FTP](https://github.com/xlstacklab/24InfoCom_FTP) |
 | **LightThief** | USENIX Security 2023; optical communication security and encoded-light backscatter | [23Security_LightThief](https://github.com/xlstacklab/23Security_LightThief) |
-| **TScatter** | NSDI 2021; WiFi OFDM backscatter, with an over-the-air hardware prototype | [21NSDI_TScatter](https://github.com/xlstacklab/21NSDI_TScatter) · [▶ Live demo](https://xlstacklab.github.io/demo/tscatter/) |
-| **LScatter** | SIGCOMM 2020 · Backscatter communication using ambient LTE signals | [20SIGCOMM_LScatter](https://github.com/xlstacklab/20SIGCOMM_LScatter) · [▶ Demo](https://xlstacklab.github.io/demo/lscatter/) |
+| **TScatter** | NSDI 2021; WiFi OFDM backscatter, with an over-the-air hardware prototype | [21NSDI_TScatter](https://github.com/xlstacklab/21NSDI_TScatter) · [▶ Live Demo](https://xlstacklab.github.io/demo/tscatter/) |
+| **LScatter** | SIGCOMM 2020 · Backscatter communication using ambient LTE signals | [20SIGCOMM_LScatter](https://github.com/xlstacklab/20SIGCOMM_LScatter) · [▶ Live Demo](https://xlstacklab.github.io/demo/lscatter/) |
 | **VMscatter** | NSDI 2020; WiFi MIMO backscatter | [20NSDI_VMscatter](https://github.com/xlstacklab/20NSDI_VMscatter) |
 
 ## Research Interests
