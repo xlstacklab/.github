@@ -24,18 +24,18 @@ systems**, and **Physical AI** through reproducible systems, measurements, and c
 
 ## Featured Demos
 
-**LScatter (SIGCOMM 2020).** Can a low-power tag send data anytime, anywhere?
-Our tag uses the LTE downlink already present at its antenna. Watch the switch encode bits on the reflection and the receiver recover them.
-**[Live Demo · 3:41](https://xlstacklab.github.io/demo/lscatter/)** | [Code](https://github.com/xlstacklab/20SIGCOMM_LScatter)
-
-<a href="https://xlstacklab.github.io/demo/lscatter/"><img src="https://xlstacklab.github.io/media/lscatter/teaser.gif" alt="LScatter tag reflecting a 761 MHz LTE downlink" width="640"></a>
-
 **TScatter (NSDI 2021), live over the air.** A commodity ESP32 sends 54 Mb/s Wi-Fi.
 Our backscatter tag rotates the phase of every OFDM sample and carries up to
 10.62 Mb/s of its own data, which a USRP decodes in real time.
 **[Live Demo · 4:51](https://xlstacklab.github.io/demo/tscatter/)** | [Code](https://github.com/xlstacklab/21NSDI_TScatter)
 
 <a href="https://xlstacklab.github.io/demo/tscatter/"><img src="https://xlstacklab.github.io/media/tscatter/teaser.gif" alt="TScatter live over-the-air demo" width="640"></a>
+
+**LScatter (SIGCOMM 2020).** Can a low-power tag send data anytime, anywhere?
+Our tag uses the LTE downlink already present at its antenna. Watch the switch encode bits on the reflection and the receiver recover them.
+**[Live Demo · 3:41](https://xlstacklab.github.io/demo/lscatter/)** | [Code](https://github.com/xlstacklab/20SIGCOMM_LScatter)
+
+<a href="https://xlstacklab.github.io/demo/lscatter/"><img src="https://xlstacklab.github.io/media/lscatter/teaser.gif" alt="LScatter tag reflecting a 761 MHz LTE downlink" width="640"></a>
 
 ## Research Code
 
