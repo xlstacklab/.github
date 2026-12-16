@@ -31,18 +31,18 @@ Our backscatter tag rotates the phase of every OFDM sample and carries up to
 
 <a href="https://xlstacklab.github.io/demo/tscatter/"><img src="https://xlstacklab.github.io/21NSDI_TScatter/media/demo_teaser.gif" alt="TScatter live over-the-air demo" width="640"></a>
 
-**LScatter (SIGCOMM 2020).** Can a low-power tag send data anytime, anywhere?
-Our tag uses the LTE downlink already present at its antenna. Watch the switch encode bits on the reflection and the receiver recover them.
-**[Live Demo · 3:41](https://xlstacklab.github.io/demo/lscatter/)** | [Code](https://github.com/xlstacklab/20SIGCOMM_LScatter)
-
-<a href="https://xlstacklab.github.io/demo/lscatter/"><img src="https://xlstacklab.github.io/20SIGCOMM_LScatter/media/demo_teaser.gif" alt="LScatter tag reflecting an LTE downlink" width="640"></a>
-
 **VMscatter (NSDI 2020), live over the air.** Space-time coded backscatter for
 arbitrary MIMO configurations. In this 1 × 4 × 4 demo, the tag runs a space-time code
 on its four RF switches and four receive antennas decode 18 million bits with zero bit errors.
 **[Live Demo · 4:37](https://xlstacklab.github.io/demo/vmscatter/)** | [Code](https://github.com/xlstacklab/20NSDI_VMscatter)
 
 <a href="https://xlstacklab.github.io/demo/vmscatter/"><img src="https://xlstacklab.github.io/20NSDI_VMscatter/media/demo_teaser.gif" alt="VMscatter live over-the-air demo" width="640"></a>
+
+**LScatter (SIGCOMM 2020).** Can a low-power tag send data anytime, anywhere?
+Our tag uses the LTE downlink already present at its antenna. Watch the switch encode bits on the reflection and the receiver recover them.
+**[Live Demo · 3:41](https://xlstacklab.github.io/demo/lscatter/)** | [Code](https://github.com/xlstacklab/20SIGCOMM_LScatter)
+
+<a href="https://xlstacklab.github.io/demo/lscatter/"><img src="https://xlstacklab.github.io/20SIGCOMM_LScatter/media/demo_teaser.gif" alt="LScatter tag reflecting an LTE downlink" width="640"></a>
 
 ## Research Code
 
@@ -56,8 +56,8 @@ on its four RF switches and four receive antennas decode 18 million bits with ze
 | **FTP** | INFOCOM 2024; millimeter-wave networking and beam training | [24InfoCom_FTP](https://github.com/xlstacklab/24InfoCom_FTP) |
 | **LightThief** | USENIX Security 2023; optical communication security and encoded-light backscatter | [23Security_LightThief](https://github.com/xlstacklab/23Security_LightThief) |
 | **TScatter** | NSDI 2021; WiFi OFDM backscatter, with an over-the-air hardware prototype | [21NSDI_TScatter](https://github.com/xlstacklab/21NSDI_TScatter) · [▶ Live Demo](https://xlstacklab.github.io/demo/tscatter/) |
-| **LScatter** | SIGCOMM 2020 · Backscatter communication using ambient LTE signals | [20SIGCOMM_LScatter](https://github.com/xlstacklab/20SIGCOMM_LScatter) · [▶ Live Demo](https://xlstacklab.github.io/demo/lscatter/) |
 | **VMscatter** | NSDI 2020; WiFi MIMO backscatter for arbitrary MIMO configurations, with an over-the-air hardware prototype | [20NSDI_VMscatter](https://github.com/xlstacklab/20NSDI_VMscatter) · [▶ Live Demo](https://xlstacklab.github.io/demo/vmscatter/) |
+| **LScatter** | SIGCOMM 2020 · Backscatter communication using ambient LTE signals | [20SIGCOMM_LScatter](https://github.com/xlstacklab/20SIGCOMM_LScatter) · [▶ Live Demo](https://xlstacklab.github.io/demo/lscatter/) |
 
 ## Research Interests
 
