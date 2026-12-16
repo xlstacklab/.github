@@ -35,7 +35,7 @@ Our backscatter tag rotates the phase of every OFDM sample and carries up to
 Our tag uses the LTE downlink already present at its antenna. Watch the switch encode bits on the reflection and the receiver recover them.
 **[Live Demo · 3:41](https://xlstacklab.github.io/demo/lscatter/)** | [Code](https://github.com/xlstacklab/20SIGCOMM_LScatter)
 
-<a href="https://xlstacklab.github.io/demo/lscatter/"><img src="https://xlstacklab.github.io/media/lscatter/teaser.gif" alt="LScatter tag reflecting an LTE downlink" width="640"></a>
+<a href="https://xlstacklab.github.io/demo/lscatter/"><img src="https://xlstacklab.github.io/media/lscatter/teaser.gif?v=2" alt="LScatter tag reflecting an LTE downlink" width="640"></a>
 
 ## Research Code
 
